@@ -1,0 +1,579 @@
+{
+  "venues": [
+    {
+      "id": "sukriti",
+      "name": "Sukriti Art Gallery",
+      "address": "Jawahar Kala Kendra, 2 Jawaharlal Nehru Marg, Jaipur 302004",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "krishnayan",
+      "name": "Krishnayan",
+      "address": "Jawahar Kala Kendra, 2 Jawaharlal Nehru Marg, Jaipur 302004",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "main-quadrangle",
+      "name": "Main Quadrangle",
+      "address": "Jawahar Kala Kendra, 2 Jawaharlal Nehru Marg, Jaipur 302004",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "rangayan",
+      "name": "Rangayan",
+      "address": "Jawahar Kala Kendra, 2 Jawaharlal Nehru Marg, Jaipur 302004",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "surekh",
+      "name": "Surekh Art Gallery",
+      "address": "Jawahar Kala Kendra, 2 Jawaharlal Nehru Marg, Jaipur 302004",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "madhyavarti",
+      "name": "Madhyavarti",
+      "address": "Jawahar Kala Kendra, 2 Jawaharlal Nehru Marg, Jaipur 302004",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "toss",
+      "name": "TOSS, Jaipur",
+      "address": null,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "old-city",
+      "name": "Old City, Jaipur",
+      "address": null,
+      "latitude": null,
+      "longitude": null
+    }
+  ],
+  "events": [
+    {
+      "id": "baawra-live",
+      "number": 1,
+      "title": "Baawra Live",
+      "type": "concert",
+      "credit": "Swanand Kirkire’s concert",
+      "description": "For the first time in Jaipur, and as the closing night of Jairangam we bring you Baawra Live, Swanand Kirkire's musical universe brought to the stage. It's a celebration of songs, poetry and melodies that have found a place in the hearts of audiences across generations. Bringing together some of his most loved compositions from Indian cinema alongside his original music, Baawra is an intimate yet high-energy live experience, backed by a dynamic ensemble of musicians. Rooted in the simplicity of good songwriting and the power of shared emotion, the concert moves effortlessly between nostalgia, poetry, humour and soulful music. Conceptualised as one of India's first sing-along concert experiences and curated by Tamboo, Baawra breaks away from the conventional performer-audience dynamic. Here, the audience is as much a part of the performance as the musicians on stage. Familiar songs become collective anthems, forgotten lyrics find their way back, and individual memories turn into a shared musical celebration",
+      "image": "/images/baawra-live.jpg",
+      "image_alt": "A singer in an embroidered jacket raises one arm to the crowd while singing into a microphone.",
+      "small_image": false,
+      "note": "Closing night of Jairangam",
+      "duration_minutes": 90,
+      "language": "Hindi",
+      "age_limit": null
+    },
+    {
+      "id": "yo-brother-this-is-95",
+      "number": 2,
+      "title": "Yo brother, this is 95!",
+      "type": "theatre",
+      "credit": "Written and directed by Swanand Kirkire",
+      "description": "Set in small-town India in 1995, at the cusp of economic liberalisation, Yo Brother, This Is 95 follows a group of young door-to-door vacuum cleaner salesmen navigating a country in the midst of profound change. As new products enter Indian homes and consumer culture begins to take root, the promise of a better life brings with it a new language of aspiration, competition and corporate ambition. For these young salesmen, every doorstep is an opportunity, every sale a measure of success, and every failure a reminder of how difficult it is to get ahead. Through their everyday adventures and struggles, the play captures the contradictions of a society caught between old-world values and new-world ambitions. Written and directed by Swanand Kirkire, this musical blends satire, dark humour, folk energy and ensemble-driven storytelling to create a quirky, high-energy theatrical experience. Beneath its music and madness is a reflection on the cost of ambition, revisiting a defining moment in India's recent history to uncover the seeds of the world we inhabit today.",
+      "image": "/images/yo-brother-this-is-95.jpg",
+      "image_alt": "A man in a suit leaps in front of a giant television frame as two others watch.",
+      "small_image": false,
+      "note": null,
+      "duration_minutes": 120,
+      "language": "Hindi",
+      "age_limit": null
+    },
+    {
+      "id": "seconds-before-coming",
+      "number": 3,
+      "title": "Seconds Before Coming",
+      "type": "theatre",
+      "credit": "Directed by Rishika Kaushik and Anirudh Rudy Nair",
+      "description": "Freshly kissed by a man she calls 'Bhaiya', an eleven-year-old girl believes she has fallen in love. Now an adult looking back, things appear different: her love story lies upended into a cautionary tale. The performance revisits this experience through memory and explores the complicated relationship between childhood, consent and understanding.",
+      "image": "/images/seconds-before-coming.jpg",
+      "image_alt": "A performer in black holds a peach cloth stretched out behind her head.",
+      "small_image": false,
+      "note": null,
+      "duration_minutes": 85,
+      "language": "English and Hindi",
+      "age_limit": 16
+    },
+    {
+      "id": "amb-da-boota",
+      "number": 4,
+      "title": "Amb da Boota",
+      "type": "theatre",
+      "credit": "Written and directed by Anya Ghai, Bhavya Rampal, Jai Prakash Kumar, Pranjal Vaid and Priyanshu Gupta",
+      "description": "Amb Da Boota follows Lata, a woman in her mid-40s diagnosed with a terminal illness. As she inches closer to death, she expresses an unexpected wish: to become a mango tree. While her family wrestles grief, anger, betrayal, and confusion, Lata embarks on a whimsical, inward journey of her own. This is a world where the real and the fantastic go hand in hand. A highly realistic setup which is constantly invaded by elements that are too fantastic to exist in it. This is the world of Lata where other characters try to exist and make sense through reason, and they fail; giving birth to the central conflict of the play. Lata and all the other characters alternatively live their stories and become the tellers of their own stories, undergoing transformation. They do not remain unchanged in the telling. The play delicately balances the emotional weight of death and loss with moments of tenderness, humour, and imagination. It explores the complexities of familial relationships, gender roles, and the quiet intricacies of loneliness, asking what it means to seek transformation even at the edge of life.",
+      "image": "/images/amb-da-boota.jpg",
+      "image_alt": "Two performers lean together in front of a musician and a long red cloth.",
+      "small_image": false,
+      "note": null,
+      "duration_minutes": 75,
+      "language": "Hindi, Punjabi and English",
+      "age_limit": null
+    },
+    {
+      "id": "how-much-is-too-much",
+      "number": 5,
+      "title": "How Much is too Much?",
+      "type": "dance",
+      "credit": "Choreographed and performed by Priyakshi Agarwal",
+      "description": "Explores the everyday violence of moral policing, caste and religious discrimination, and the many ways in which bodies, relationships and freedoms are controlled. It reflects on oppressive structures that seek to divide us, silence us and take away our dreams, dignity and right to choose how we live. Through movement, text, sound, songs and collective voices, the performance traces a journey from vulnerability and confrontation towards solidarity, resistance and the possibility of a world founded on equality, justice, liberty and fraternity. Even when everything seems determined to break us, how do we continue to stand together, imagine and fight?",
+      "image": "/images/how-much-is-too-much.jpg",
+      "image_alt": "A dancer raises a clenched fist and looks up.",
+      "small_image": false,
+      "note": null,
+      "duration_minutes": 45,
+      "language": "English and Hindi",
+      "age_limit": null
+    },
+    {
+      "id": "antarman-ke-dhaage",
+      "number": 6,
+      "title": "Antarman Ke Dhaage",
+      "type": "theatre",
+      "credit": "Directed by Babita Madan · Based on Amrita Pritam Stories",
+      "description": "Antarman Ke Dhaage: Ek Amrita offers the audience not merely an opportunity to experience literature, but invites them on an emotional journey through love, pain, memory, silence and self-discovery. A theatrical journey where words become stories, stories become emotions, and emotions become the threads of our inner selves. The production creates an intimate bridge between literature and theatre. It seeks to bring alive the sensitivity of Amrita's words, the fearlessness of her expression, and her timeless voice of feminine dignity, self-respect and independent consciousness.",
+      "image": "/images/antarman-ke-dhaage.jpg",
+      "image_alt": "Two readers sit at a draped table with microphones and open pages.",
+      "small_image": false,
+      "note": null,
+      "duration_minutes": 65,
+      "language": "Hindi, Urdu and Punjabi",
+      "age_limit": null
+    },
+    {
+      "id": "silhouettes",
+      "number": 7,
+      "title": "Silhouettes",
+      "type": "theatre",
+      "credit": "Directed by Sandhya Gokhale",
+      "description": "The play weaves together two female figures caught in the gaze of a young male documentary maker: Greta, accused of art theft, and Maya, a respected professor of literature. The third woman, Deep, carries a restless defiance that belongs to Gen Z. Their encounters expose the hidden currents flowing beneath the bruises left by patriarchy. Rather than offering neat answers, the play poses unsettling questions: what does it mean for women to claim their own voice when even recognition is relational and comes framed by others?",
+      "image": "/images/silhouettes.jpg",
+      "image_alt": "A woman stands in shadow behind a man in a rocking chair.",
+      "small_image": false,
+      "note": null,
+      "duration_minutes": 90,
+      "language": "English",
+      "age_limit": null
+    },
+    {
+      "id": "we-push-the-sky",
+      "number": 8,
+      "title": "We Push The Sky",
+      "type": "theatre",
+      "credit": "Directed by Ujwala Rao · Written and performed by Nisha Abdulla",
+      "description": "We Push The Sky is an interactive solo performance that weaves together food, song, story, myth, and history. Where personal stories meet community histories, survival stories of the Karbala entwine with songs of the Mappila Ramayana, and anecdotes from the past confront desires about the future. A play that reflects on an urgent social reality of our times: friendships that have been lost, gained, or have endured amidst shrill political rhetoric across the world.",
+      "image": "/images/we-push-the-sky.jpg",
+      "image_alt": "A performer in a magenta kurta speaks with one hand raised to her face.",
+      "small_image": false,
+      "note": null,
+      "duration_minutes": 75,
+      "language": "English",
+      "age_limit": 16
+    },
+    {
+      "id": "swang-jas-ki-tas",
+      "number": 9,
+      "title": "Swang : Jas Ki Tas",
+      "type": "theatre",
+      "credit": "Written and directed by Akshay Singh Thakur",
+      "description": "Swang - Jas Ki Tas brings the traditional Bundelkhandi folk form to the stage through music, folk songs, humour, satire and dance. A story of ego, authority and blind obedience, it unfolds through the courage and wisdom of the women who challenge the status quo.",
+      "image": "/images/swang-jas-ki-tas.jpg",
+      "image_alt": "Two dancers in bright Bundelkhandi costume perform before a row of musicians.",
+      "small_image": false,
+      "note": null,
+      "duration_minutes": 90,
+      "language": "Hindi and Bundeli",
+      "age_limit": null
+    },
+    {
+      "id": "ottam-born-to-run",
+      "number": 10,
+      "title": "Ottam : Born to Run",
+      "type": "theatre",
+      "credit": "Written and directed by Sapan Saran",
+      "description": "A play set in the world of athletics! Ottam traces the life of Akai Amaran, a Paraiyar girl from rural Tamil Nadu, who battles caste and class barriers to become one of India's leading track and field athletes. Her arduously created world collapses when she is asked to undertake a gender test. The questions of gender and sex that govern our everyday existence become most apparent in the field of sport where the body is on display for anyone who wishes to dissect it. Akai's existence, further highlighted by her victories, poses a challenge to socially established norms.",
+      "image": "/images/ottam-born-to-run.jpg",
+      "image_alt": "An ensemble leans forward, hands outstretched, under blue and gold light.",
+      "small_image": false,
+      "note": null,
+      "duration_minutes": 120,
+      "language": "Hindi and English",
+      "age_limit": null
+    },
+    {
+      "id": "knockers",
+      "number": 11,
+      "title": "Knockers",
+      "type": "theatre",
+      "credit": "Written and directed by V. Balakrishnan",
+      "description": "Knockers is a one-person performance of five monologues that looks at life after mastectomy, its complex physical, emotional, and societal aftermath, with honesty, grit and disarming humour. It tackles big questions about identity and stigma, but does so with warmth and wit. A reckoning with scars, with shame, with strength. It asks: When the body changes, who decides what remains sacred? Together, these voices bring forth a range of experiences shaped by grief, rage, humour, resistance and self-definition. Intimate, unapologetic and defiant. Knockers is not just a narrative, it is an act of reclaiming the body as personal, political, and profoundly human.",
+      "image": "/images/knockers.jpg",
+      "image_alt": "A performer in a headscarf crouches, holding a small round object.",
+      "small_image": false,
+      "note": null,
+      "duration_minutes": 80,
+      "language": "English",
+      "age_limit": 18
+    },
+    {
+      "id": "zero-ban-gaya-hero",
+      "number": 12,
+      "title": "Zero Ban Gaya Hero",
+      "type": "theatre",
+      "credit": "Written by Samarth Shandilya and Gagan Mishra",
+      "description": "A humorous and educational children's theatre production that explores the importance of Mathematics through an entertaining mystery-adventure. The children realise that the absence of a single digit has disturbed the entire numerical system. They decide to investigate the mystery and seek help from Aryabhatt, who is associated with the invention of Zero in the story. The play uses comedy, mystery, fantasy and interactive theatrical situations to communicate an important educational idea: even something that appears to be \"nothing\" can have enormous value. Zero may look insignificant on its own, but its presence can completely change the value and meaning of numbers. Thus, the missing Zero ultimately becomes the Hero of the story.",
+      "image": "/images/zero-ban-gaya-hero.jpg",
+      "image_alt": "A young cast in bright costumes sits along the edge of a stage.",
+      "small_image": false,
+      "note": null,
+      "duration_minutes": 60,
+      "language": "Hindi",
+      "age_limit": null
+    },
+    {
+      "id": "lappoojhanna",
+      "number": 13,
+      "title": "Lappoojhanna",
+      "type": "theatre",
+      "credit": "Directed by Anuranjan Sharma",
+      "description": "Ashok Pande moves from Almora to Ramnagar. This shift brings a complete transformation in his life, taking him through experiences filled with wonder, joy, sorrow, and deep reflection. He gradually explores the deeper layers of friendship, love, separation, society, religion, and economic inequality. The play draws on memory and lived experiences, with humour and emotion running through its narrative.",
+      "image": "/images/lappoojhanna.jpg",
+      "image_alt": "Two performers in matching red floral dresses clap and smile.",
+      "small_image": false,
+      "note": null,
+      "duration_minutes": 110,
+      "language": "Hindi",
+      "age_limit": null
+    },
+    {
+      "id": "mogra",
+      "number": 14,
+      "title": "Mogrā",
+      "type": "theatre",
+      "credit": "Written, performed and directed by Archita Naik",
+      "description": "Who has authority over the womb? It is among the oldest questions a society asks, and among the least settled. \"Mogrã\" is a solo performance conceived from the artist's lived experience: a decision about her own body that she has chosen to turn outward into an inquiry. It asks a question as old as the Dwapar Yug and as present as a clinic waiting room: who has authority over the womb and why? The line of enquiry expands to pro-life vs pro-choice discourse. It asks whether the authority societies claim over creation, over the womb, is itself the deepest illusion.",
+      "image": "/images/mogra.jpg",
+      "image_alt": "A performer draped in white cloth sits before a white brick wall.",
+      "small_image": false,
+      "note": null,
+      "duration_minutes": 75,
+      "language": "English, Hindi and Marathi",
+      "age_limit": 16
+    },
+    {
+      "id": "decade-of-decembers",
+      "number": 15,
+      "title": "Decade Of Decembers",
+      "type": "theatre",
+      "credit": "Written and directed by Shreya Kishanpuria and Navya Shah",
+      "description": "Three women meet every December to document themselves through photographs, film and sound at their chosen park in Jaipur which remains the same each year. Since the women being documented are all dancers and movers, the project invites reflection on their ageing bodies, transitions in movement abilities and the changes they embed within their skin. The project documents not just the physical features but also their emotional state at the end of each year, documenting the outer as well as inner landscape. Decade of Decembers is an interdisciplinary research project to stand witness to our ever-transitioning bodies and our ideas of our bodies that we carry so deeply within ourselves.",
+      "image": "/images/decade-of-decembers.jpg",
+      "image_alt": "A figure reaches up in front of a blue projection of a park.",
+      "small_image": false,
+      "note": null,
+      "duration_minutes": 40,
+      "language": "English",
+      "age_limit": null
+    },
+    {
+      "id": "mohabbat-ke-shayar-bashir-badr",
+      "number": 16,
+      "title": "Mohabbat Ke Shayar, Bashir Badr",
+      "type": "exhibition",
+      "credit": "A tribute to Bashir Badr · Curated by Taiyeb Badr, Akanksha Asopa and Mann",
+      "description": "For decades, his couplets travelled far beyond the pages they were printed on, into mushairas and college canteens, speeches and railway platforms, and late-night messages from people who may never have known his name. He wrote over 18,000 couplets in the language people actually spoke, earned the Padma Shri and the Sahitya Akademi Award, and became one of the most quoted shayars India has known. When he passed away in May, at 91, the country returned to his verses. This exhibition, made with his family, is our way of doing the same: a space where you don't just read Bashir Badr; you sit with him for a while. It moves through his life, his voice, his words, and what we keep of him, ending at a memory wall where visitors leave the sher they remember, to be bound into a book for his family. On 25 December, a talk would be held in his memory and his legacy along with his son Taiyeb Badr.",
+      "image": "/images/mohabbat-ke-shayar-bashir-badr.jpg",
+      "image_alt": "Portrait of Bashir Badr in glasses.",
+      "small_image": true,
+      "note": "Daily walkthrough at 6:00 pm",
+      "duration_minutes": null,
+      "language": null,
+      "age_limit": null
+    },
+    {
+      "id": "present-continuous",
+      "number": 17,
+      "title": "Present Continuous by Khushi Maroo (Movement Workshop)",
+      "type": "workshop",
+      "credit": null,
+      "description": "A movement workshop that explores the connection between the body and mind through movement. It invites participants to reconnect with their bodies and experience movement in a new way.",
+      "image": null,
+      "image_alt": null,
+      "small_image": false,
+      "note": null,
+      "duration_minutes": null,
+      "language": null,
+      "age_limit": null
+    },
+    {
+      "id": "the-making-of-an-independent-artist",
+      "number": 18,
+      "title": "The Making Of An Independent Artist: Finding Your Own Way In The Economy",
+      "type": "talk",
+      "credit": "Dr. Wamiq Saifi in conversation with Shambhavi, Ramaanshi & Shaan Bhatnagar",
+      "description": "What does it take to turn a creative instinct into a profession? As art, design and digital media open up new possibilities for work and entrepreneurship, more people are finding careers outside conventional paths. This conversation brings together three practitioners from the worlds of textile design, interior design and painting, and digital content to explore what it means to build a career in the creative fields today. From finding your starting point and learning the ropes to building a body of work, finding clients, making a living and eventually earning recognition in your field, we look at the journeys behind the success stories. What does it take to make a name for yourself, and what might the road look like for someone just starting out?",
+      "image": null,
+      "image_alt": null,
+      "small_image": false,
+      "note": null,
+      "duration_minutes": 60,
+      "language": "Hindi and English",
+      "age_limit": null
+    },
+    {
+      "id": "irrfan-tumhaare-liye-chittiyan-aayi-hai",
+      "number": 19,
+      "title": "Irrfan, tumhaare liye chittiyan aayi hai",
+      "type": "talk",
+      "credit": "For You, Irrfan: a talk with Amir Hamza, Vikas Rawal, Shilpi Batra, Suruchi, Mia Maelzer and Abhishek Sharma",
+      "description": "A discussion on Irrfan sahab, his craft, process, and legacy with a friend of his, some cinema makers from Jaipur who have been inspired by his work, to talk about the lasting impact he has left on the people as an artist. Along with this, a book discussion on ‘Irrfan, tumhaare liye chittiyan aayi hai’ a book consisting of letters written to him by his close friends and colleagues post we lost him. It’s a tribute session as he was also Jairangam’s brand ambassador a decade back.",
+      "image": "/images/irrfan-tumhaare-liye-chittiyan-aayi-hai.jpg",
+      "image_alt": "Portrait of Irrfan in a dark jacket.",
+      "small_image": true,
+      "note": null,
+      "duration_minutes": 60,
+      "language": "Hindi and English",
+      "age_limit": null
+    },
+    {
+      "id": "gali-and-ghanti",
+      "number": 20,
+      "title": "Gali and Ghanti",
+      "type": "walk",
+      "credit": "Led by Yashashvi Rathore",
+      "description": null,
+      "image": null,
+      "image_alt": null,
+      "small_image": false,
+      "note": null,
+      "duration_minutes": null,
+      "language": null,
+      "age_limit": null
+    },
+    {
+      "id": "remembering-bashir-badr",
+      "number": 21,
+      "title": "Remembering Bashir Badr, Mohabbat Ke Shayar",
+      "type": "talk",
+      "credit": "Taiyeb Badr and Rohit Singh",
+      "description": "On 25 December, a talk would be held in his memory and his legacy along with his son Taiyeb Badr.",
+      "image": "/images/mohabbat-ke-shayar-bashir-badr.jpg",
+      "image_alt": "Portrait of Bashir Badr in glasses.",
+      "small_image": true,
+      "note": null,
+      "duration_minutes": 60,
+      "language": "Hindi and English",
+      "age_limit": null
+    }
+  ],
+  "performances": [
+    {
+      "event_id": "decade-of-decembers",
+      "label": null,
+      "day": "2026-12-24",
+      "start_time": "11:00",
+      "end_time": "11:40",
+      "venue_id": "sukriti"
+    },
+    {
+      "event_id": "mogra",
+      "label": null,
+      "day": "2026-12-24",
+      "start_time": "12:00",
+      "end_time": "13:15",
+      "venue_id": "krishnayan"
+    },
+    {
+      "event_id": "the-making-of-an-independent-artist",
+      "label": null,
+      "day": "2026-12-24",
+      "start_time": "14:00",
+      "end_time": "15:00",
+      "venue_id": "main-quadrangle"
+    },
+    {
+      "event_id": "lappoojhanna",
+      "label": null,
+      "day": "2026-12-24",
+      "start_time": "16:00",
+      "end_time": "17:50",
+      "venue_id": "rangayan"
+    },
+    {
+      "event_id": "mohabbat-ke-shayar-bashir-badr",
+      "label": "Exhibition walkthrough",
+      "day": "2026-12-24",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue_id": "surekh"
+    },
+    {
+      "event_id": "zero-ban-gaya-hero",
+      "label": null,
+      "day": "2026-12-25",
+      "start_time": "11:00",
+      "end_time": "12:00",
+      "venue_id": "sukriti"
+    },
+    {
+      "event_id": "knockers",
+      "label": null,
+      "day": "2026-12-25",
+      "start_time": "12:00",
+      "end_time": "13:20",
+      "venue_id": "krishnayan"
+    },
+    {
+      "event_id": "remembering-bashir-badr",
+      "label": null,
+      "day": "2026-12-25",
+      "start_time": "14:00",
+      "end_time": "15:00",
+      "venue_id": "main-quadrangle"
+    },
+    {
+      "event_id": "ottam-born-to-run",
+      "label": null,
+      "day": "2026-12-25",
+      "start_time": "16:00",
+      "end_time": "18:00",
+      "venue_id": "rangayan"
+    },
+    {
+      "event_id": "mohabbat-ke-shayar-bashir-badr",
+      "label": "Exhibition walkthrough",
+      "day": "2026-12-25",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue_id": "surekh"
+    },
+    {
+      "event_id": "swang-jas-ki-tas",
+      "label": null,
+      "day": "2026-12-25",
+      "start_time": "19:00",
+      "end_time": "20:30",
+      "venue_id": "madhyavarti"
+    },
+    {
+      "event_id": "present-continuous",
+      "label": null,
+      "day": "2026-12-26",
+      "start_time": "10:00",
+      "end_time": null,
+      "venue_id": "toss"
+    },
+    {
+      "event_id": "zero-ban-gaya-hero",
+      "label": null,
+      "day": "2026-12-26",
+      "start_time": "11:00",
+      "end_time": "12:00",
+      "venue_id": "sukriti"
+    },
+    {
+      "event_id": "we-push-the-sky",
+      "label": null,
+      "day": "2026-12-26",
+      "start_time": "12:00",
+      "end_time": "13:15",
+      "venue_id": "krishnayan"
+    },
+    {
+      "event_id": "irrfan-tumhaare-liye-chittiyan-aayi-hai",
+      "label": null,
+      "day": "2026-12-26",
+      "start_time": "14:00",
+      "end_time": "15:00",
+      "venue_id": "main-quadrangle"
+    },
+    {
+      "event_id": "silhouettes",
+      "label": null,
+      "day": "2026-12-26",
+      "start_time": "16:00",
+      "end_time": "17:30",
+      "venue_id": "rangayan"
+    },
+    {
+      "event_id": "mohabbat-ke-shayar-bashir-badr",
+      "label": "Exhibition walkthrough",
+      "day": "2026-12-26",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue_id": "surekh"
+    },
+    {
+      "event_id": "yo-brother-this-is-95",
+      "label": null,
+      "day": "2026-12-26",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "venue_id": "madhyavarti"
+    },
+    {
+      "event_id": "gali-and-ghanti",
+      "label": null,
+      "day": "2026-12-27",
+      "start_time": "07:00",
+      "end_time": null,
+      "venue_id": "old-city"
+    },
+    {
+      "event_id": "antarman-ke-dhaage",
+      "label": null,
+      "day": "2026-12-27",
+      "start_time": "11:00",
+      "end_time": "12:05",
+      "venue_id": "sukriti"
+    },
+    {
+      "event_id": "amb-da-boota",
+      "label": null,
+      "day": "2026-12-27",
+      "start_time": "12:00",
+      "end_time": "13:15",
+      "venue_id": "krishnayan"
+    },
+    {
+      "event_id": "how-much-is-too-much",
+      "label": null,
+      "day": "2026-12-27",
+      "start_time": "14:00",
+      "end_time": "14:45",
+      "venue_id": "main-quadrangle"
+    },
+    {
+      "event_id": "seconds-before-coming",
+      "label": null,
+      "day": "2026-12-27",
+      "start_time": "16:00",
+      "end_time": "17:25",
+      "venue_id": "rangayan"
+    },
+    {
+      "event_id": "mohabbat-ke-shayar-bashir-badr",
+      "label": "Exhibition walkthrough",
+      "day": "2026-12-27",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue_id": "surekh"
+    },
+    {
+      "event_id": "baawra-live",
+      "label": null,
+      "day": "2026-12-27",
+      "start_time": "19:00",
+      "end_time": "20:30",
+      "venue_id": "madhyavarti"
+    }
+  ]
+}
