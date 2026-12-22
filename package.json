@@ -1,0 +1,32 @@
+{
+  "name": "jairangam",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "seed:sql": "node scripts/make-seed.mjs",
+    "test": "vitest run tests/unit",
+    "test:db": "bash supabase/tests/run.sh",
+    "test:e2e": "playwright test && DEMO=1 playwright test"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
+    "motion": "^15.0.3",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
