@@ -17,10 +17,12 @@ export function formatTime(time: string) {
   return `${h % 12 || 12}:${String(m).padStart(2, "0")} ${h < 12 ? "am" : "pm"}`;
 }
 
-export function whenLine(event: FestivalEvent) {
-  const first = event.performances[0];
+/** The first showing, or the first on one day when a day is given. */
+export function whenLine(event: FestivalEvent, day?: string | null) {
+  const shows = day ? event.performances.filter((show) => show.day === day) : event.performances;
+  const first = shows[0];
   if (!first) return "Date to be confirmed";
-  const more = event.performances.length - 1;
+  const more = shows.length - 1;
   return [
     formatDay(first.day, "short"),
     first.start_time ? formatTime(first.start_time) : "time to be confirmed",
@@ -60,6 +62,33 @@ export function groupByDay(events: FestivalEvent[]) {
       day,
       shows: shows.sort((a, b) => (a.show.start_time ?? "99").localeCompare(b.show.start_time ?? "99")),
     }));
+}
+
+/** Today's date in Jaipur, as 2026-12-25. */
+export const jaipurDay = (now: number) => new Date(now + 5.5 * 3600_000).toISOString().slice(0, 10);
+
+/** What is on at this moment, and whatever starts next. Shows with no known end are never called "on now". */
+export function nowAndNext(events: FestivalEvent[], now: number) {
+  const shows = groupByDay(events).flatMap(({ shows }) => shows).flatMap(({ event, show }) => {
+    if (!show.start_time) return [];
+    const start = jaipurTime(show.day, show.start_time).getTime();
+    let end = show.end_time ? jaipurTime(show.day, show.end_time).getTime() : start;
+    if (end < start) end += 24 * 3600_000;
+    return [{ event, show, start, end }];
+  });
+  const later = shows.filter((show) => show.start > now);
+  return {
+    now: shows.filter((show) => show.start <= now && now < show.end),
+    next: later.filter((show) => show.start === later[0].start),
+  };
+}
+
+/** "2 days 3 h", "5 h 12 min" or "12 min" */
+export function countdown(ms: number) {
+  const minutes = Math.max(1, Math.ceil(ms / 60_000));
+  const [d, h, m] = [Math.floor(minutes / 1440), Math.floor(minutes / 60) % 24, minutes % 60];
+  if (d) return `${d} ${d === 1 ? "day" : "days"}${h ? ` ${h} h` : ""}`;
+  return [h && `${h} h`, m && `${m} min`].filter(Boolean).join(" ");
 }
 
 /* Calendar files */

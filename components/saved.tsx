@@ -34,7 +34,7 @@ export function Saved({ events }: { events: FestivalEvent[] }) {
                 <motion.li key={event.id} layout exit={{ opacity: 0, x: -40 }}>
                   <Picture event={event} />
                   <div>
-                    <h2><Link href={`/events/${event.id}`}>{tidy(event.title)}</Link></h2>
+                    <h2><Link href={`/events/${event.id}`} transitionTypes={["forward"]}>{tidy(event.title)}</Link></h2>
                     <p>{whenLine(event)}</p>
                     <label htmlFor={`remind-${event.id}`}>Email reminder</label>
                     <select id={`remind-${event.id}`} value={saved.get(event.id) ?? ""}

@@ -52,7 +52,7 @@
     {
       "id": "old-city",
       "name": "Old City, Jaipur",
-      "address": null,
+      "address": "Roop Chaturbhuj Mandir, Chhoti Chaupad, Jaipur",
       "latitude": null,
       "longitude": null
     }
@@ -168,7 +168,7 @@
       "number": 8,
       "title": "We Push The Sky",
       "type": "theatre",
-      "credit": "Directed by Ujwala Rao · Written and performed by Nisha Abdulla",
+      "credit": "Directed by Ujawala Rao · Written and performed by Nisha Abdulla",
       "description": "We Push The Sky is an interactive solo performance that weaves together food, song, story, myth, and history. Where personal stories meet community histories, survival stories of the Karbala entwine with songs of the Mappila Ramayana, and anecdotes from the past confront desires about the future. A play that reflects on an urgent social reality of our times: friendships that have been lost, gained, or have endured amidst shrill political rhetoric across the world.",
       "image": "/images/we-push-the-sky.jpg",
       "image_alt": "A performer in a magenta kurta speaks with one hand raised to her face.",
@@ -241,7 +241,7 @@
     {
       "id": "lappoojhanna",
       "number": 13,
-      "title": "Lappoojhanna",
+      "title": "Lapoojhanna",
       "type": "theatre",
       "credit": "Directed by Anuranjan Sharma",
       "description": "Ashok Pande moves from Almora to Ramnagar. This shift brings a complete transformation in his life, taking him through experiences filled with wonder, joy, sorrow, and deep reflection. He gradually explores the deeper layers of friendship, love, separation, society, religion, and economic inequality. The play draws on memory and lived experiences, with humour and emotion running through its narrative.",
@@ -265,7 +265,7 @@
       "small_image": false,
       "note": null,
       "duration_minutes": 75,
-      "language": "English, Hindi and Marathi",
+      "language": "English, Hindi, Marathi and Haryanvi",
       "age_limit": 16
     },
     {
@@ -273,7 +273,7 @@
       "number": 15,
       "title": "Decade Of Decembers",
       "type": "theatre",
-      "credit": "Written and directed by Shreya Kishanpuria and Navya Shah",
+      "credit": "Written and directed by Shreeya Kishanpuria and Navya Sah",
       "description": "Three women meet every December to document themselves through photographs, film and sound at their chosen park in Jaipur which remains the same each year. Since the women being documented are all dancers and movers, the project invites reflection on their ageing bodies, transitions in movement abilities and the changes they embed within their skin. The project documents not just the physical features but also their emotional state at the end of each year, documenting the outer as well as inner landscape. Decade of Decembers is an interdisciplinary research project to stand witness to our ever-transitioning bodies and our ideas of our bodies that we carry so deeply within ourselves.",
       "image": "/images/decade-of-decembers.jpg",
       "image_alt": "A figure reaches up in front of a blue projection of a park.",
@@ -293,7 +293,7 @@
       "image": "/images/mohabbat-ke-shayar-bashir-badr.jpg",
       "image_alt": "Portrait of Bashir Badr in glasses.",
       "small_image": true,
-      "note": "Daily walkthrough at 6:00 pm",
+      "note": "Open 11:00 am to 7:00 pm. Daily walkthrough at 6:00 pm",
       "duration_minutes": null,
       "language": null,
       "age_limit": null
@@ -309,16 +309,16 @@
       "image_alt": null,
       "small_image": false,
       "note": null,
-      "duration_minutes": null,
+      "duration_minutes": 120,
       "language": null,
-      "age_limit": null
+      "age_limit": 18
     },
     {
       "id": "the-making-of-an-independent-artist",
       "number": 18,
-      "title": "The Making Of An Independent Artist: Finding Your Own Way In The Economy",
+      "title": "The Making Of An Independent Artist: Finding Your Own Way In The Creative Economy",
       "type": "talk",
-      "credit": "Dr. Wamiq Saifi in conversation with Shambhavi, Ramaanshi & Shaan Bhatnagar",
+      "credit": "With Abhishek, Ramaanshi, Shambhavi Tiwari and Dr. Wamiq Saifi",
       "description": "What does it take to turn a creative instinct into a profession? As art, design and digital media open up new possibilities for work and entrepreneurship, more people are finding careers outside conventional paths. This conversation brings together three practitioners from the worlds of textile design, interior design and painting, and digital content to explore what it means to build a career in the creative fields today. From finding your starting point and learning the ropes to building a body of work, finding clients, making a living and eventually earning recognition in your field, we look at the journeys behind the success stories. What does it take to make a name for yourself, and what might the road look like for someone just starting out?",
       "image": null,
       "image_alt": null,
@@ -348,13 +348,13 @@
       "number": 20,
       "title": "Gali and Ghanti",
       "type": "walk",
-      "credit": "Led by Yashashvi Rathore",
-      "description": null,
+      "credit": "A temple walk led by Yashashvi Rathore",
+      "description": "A temple walk through the old city, beginning at Roop Chaturbhuj Mandir, Chhoti Chaupad. The walk takes us through the historic lanes from Chhoti Chaupad to Chandpole, exploring the architectural and cultural heritage of the temples and the stories they hold along the way. It will conclude at Madhobihariji Mandir, time permitting, or at Ram Mandir, Chandpole. Jaipur has always been more than its forts. Sawai Jai Singh II founded it in 1727, and as the city nears 300 years, the old walled quarter still runs on its oldest rhythms: craftsmen opening their shutters, chai on the boil, and temple bells ringing out of lanes too narrow for a car. Many of these temples hide in plain sight, behind carved doorways and inside old havelis that you could easily walk past. Here, faith, art and everyday life have shared the same streets for centuries. This walk is an invitation to slow down, just be, and co-exist with the history of the city.",
       "image": null,
       "image_alt": null,
       "small_image": false,
       "note": null,
-      "duration_minutes": null,
+      "duration_minutes": 120,
       "language": null,
       "age_limit": null
     },
@@ -468,7 +468,7 @@
       "label": null,
       "day": "2026-12-26",
       "start_time": "10:00",
-      "end_time": null,
+      "end_time": "12:00",
       "venue_id": "toss"
     },
     {
@@ -524,7 +524,7 @@
       "label": null,
       "day": "2026-12-27",
       "start_time": "07:00",
-      "end_time": null,
+      "end_time": "09:00",
       "venue_id": "old-city"
     },
     {
