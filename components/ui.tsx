@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { ViewTransition } from "react";
 import { demoAccount } from "@/lib/config";
 import type { FestivalEvent } from "@/lib/types";
 import { TYPES } from "@/lib/types";
@@ -32,11 +33,12 @@ export function Header() {
 
 export function Picture({ event, priority = false }: { event: FestivalEvent; priority?: boolean }) {
   if (!event.image) return <div className="pic arch-only" aria-hidden="true"><i /></div>;
+  // The same name on two pages makes the photo travel from one to the other.
   return (
-    <div className={event.small_image ? "pic portrait" : "pic"}>
+    <ViewTransition name={`photo-${event.id}`} share="photo" default="none"><div className={event.small_image ? "pic portrait" : "pic"}>
       <Image src={event.image} alt={event.image_alt ?? ""} width={1030} height={event.small_image ? 1030 : 920}
         sizes={event.small_image ? "200px" : "(max-width: 760px) 100vw, 640px"} preload={priority} />
-    </div>
+    </div></ViewTransition>
   );
 }
 
@@ -61,16 +63,16 @@ export function SaveButton({ event, label = false }: { event: FestivalEvent; lab
   );
 }
 
-export function Card({ event }: { event: FestivalEvent }) {
+export function Card({ event, day }: { event: FestivalEvent; day?: string | null }) {
   return (
     <motion.li layout="position" className="card" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, transition: { duration: 0.12 } }} transition={{ duration: 0.35, ease: "easeOut" }}>
-      <Link href={`/events/${event.id}`}>
+      <Link href={`/events/${event.id}`} transitionTypes={["forward"]}>
         <Picture event={event} />
         <span className="kind">{TYPES[event.type]}</span>
         <h3>{tidy(event.title)}</h3>
         {event.credit && <p>{event.credit}</p>}
-        <p className="when">{[event.note, whenLine(event)].filter(Boolean).join(". ")}</p>
+        <p className="when">{[event.note, whenLine(event, day)].filter(Boolean).join(". ")}</p>
       </Link>
       <SaveButton event={event} />
     </motion.li>

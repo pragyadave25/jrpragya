@@ -1,6 +1,17 @@
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
 const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
 
+/** The festival's own pages, as linked from jairangam.org. */
+export const passesUrl = "https://www.skillboxes.com/events/jairangam-sbqvwkck";
+export const festivalLinks = [
+  ["Festival website", "https://jairangam.org/"],
+  ["2026 brochure (PDF)", "https://jairangam.org/wp-content/uploads/2026/12/Jairangam-2026-Digital-Brochure.pdf"],
+  ["Contact", "https://jairangam.org/contact-us/"],
+  ["Instagram", "https://www.instagram.com/jairangam/"],
+  ["Facebook", "https://www.facebook.com/JairangamOfficial/"],
+  ["YouTube", "https://www.youtube.com/channel/UClylYYeaVUUTsZBFIwztYDg"],
+] as const;
+
 /** Null until Supabase is connected; sign-up stays closed until then. */
 export const supabaseConfig = url && key ? { url, key } : null;
 

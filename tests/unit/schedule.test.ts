@@ -1,6 +1,6 @@
 import { expect, test } from "vitest";
 import data from "@/data/programme.json";
-import { calendarFile, directionsUrl, formatDay, formatTime, groupByDay, whenLine } from "@/lib/schedule";
+import { calendarFile, countdown, directionsUrl, formatDay, formatTime, groupByDay, jaipurDay, nowAndNext, whenLine } from "@/lib/schedule";
 import { safePath } from "@/lib/safe-path";
 import type { FestivalEvent, Performance } from "@/lib/types";
 
@@ -60,4 +60,18 @@ test("sign-in only returns to this site", () => {
   for (const bad of [null, "https://evil.test", "//evil.test", "/\\evil.test", "javascript:alert(1)"]) {
     expect(safePath(bad)).toBe("/saved");
   }
+});
+
+test("on now and next follow Jaipur time", () => {
+  const plays = [event([show({ start_time: "19:00", end_time: "20:30" }), show({ day: "2026-12-26", start_time: "11:00" })])];
+  const at = (time: string) => {
+    const { now, next } = nowAndNext(plays, Date.parse(`${time}+05:30`));
+    return [now.map((s) => s.show.day), next.map((s) => s.show.day)];
+  };
+  expect(at("2026-12-25T18:59:00")).toEqual([[], ["2026-12-25"]]);
+  expect(at("2026-12-25T19:00:00")).toEqual([["2026-12-25"], ["2026-12-26"]]);
+  expect(at("2026-12-25T20:30:00")).toEqual([[], ["2026-12-26"]]);
+  expect(at("2026-12-26T11:00:00")).toEqual([[], []]); // no end time, so it is never called "on now"
+  expect(jaipurDay(Date.parse("2026-12-24T19:00:00Z"))).toBe("2026-12-25");
+  expect([30_000, 3 * 3600_000, 27 * 3600_000 + 60_000].map(countdown)).toEqual(["1 min", "3 h", "1 day 3 h"]);
 });

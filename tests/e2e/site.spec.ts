@@ -18,7 +18,7 @@ test("the programme filters and searches", async ({ page }) => {
   await fits(page);
   await page.getByRole("button", { name: /^Talk/ }).click();
   await expect(page.locator(".card")).toHaveCount(2);
-  await page.getByRole("button", { name: /^All/ }).click();
+  await page.getByRole("button", { name: /^All \d/ }).click();
   await page.getByRole("searchbox").fill("swanand");
   await expect(page.locator(".card")).toHaveCount(2);
   await page.getByRole("searchbox").fill("zzz");
@@ -88,4 +88,51 @@ test("a save that fails is taken back and explained", async ({ page }) => {
   await page.getByRole("button", { name: "Save", exact: true }).click();
   await expect(page.getByText("That change was not saved")).toBeVisible();
   await expect(page.getByRole("button", { name: "Save", exact: true })).toHaveAttribute("aria-pressed", "false");
+});
+
+test("visitors can explore by day, and see what is on now", async ({ page }) => {
+  await page.clock.setFixedTime(new Date("2026-12-24T19:30:00+05:30"));
+  await page.goto("/");
+  await expect(page.getByRole("link", { name: /On now, 1 h left Knockers/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Next, in 16 h 30 min Mogrā/ })).toBeVisible();
+  await page.getByRole("group", { name: "Show photos from one day" }).getByRole("button", { name: "Friday 25 December" }).click();
+  await expect(page.locator(".window").getByRole("link", { name: "Mogrā" })).toBeVisible();
+  await fits(page);
+  await page.getByRole("group", { name: "Filter by day" }).getByRole("button", { name: "Fri 25" }).click();
+  await expect(page.locator(".card")).toHaveCount(1);
+
+  await page.getByRole("link", { name: "See all of Friday" }).click();
+  await expect(page.getByRole("tab", { name: "Friday 25 December" })).toHaveAttribute("aria-selected", "true");
+  await expect(page.getByRole("link", { name: "Mogrā" })).toBeVisible();
+  await page.keyboard.press("Tab");
+  await page.getByRole("tab", { name: "Friday 25 December" }).press("ArrowLeft");
+  await expect(page.getByRole("tab", { name: "Thursday 24 December" })).toBeFocused();
+  await expect(page.locator(".day .live")).toContainText("On now");
+  await expect(page.getByRole("link", { name: "Mogrā" })).toBeHidden();
+  await fits(page);
+});
+
+test("an event's photo and pages move without errors", async ({ page }) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  page.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
+  await page.goto("/");
+  await page.evaluate(() => {
+    const start = document.startViewTransition.bind(document);
+    document.startViewTransition = (update) => {
+      const transition = start(update);
+      transition.ready.then(() => {
+        for (const a of document.getAnimations()) document.body.dataset.moved += ` ${(a.effect as KeyframeEffect).pseudoElement}`;
+      }).catch(() => {});
+      return transition;
+    };
+  });
+  await page.locator(".card").getByRole("link", { name: /Silhouettes/ }).click();
+  await expect(page.locator("body")).toHaveAttribute("data-moved", /group\(photo-silhouettes\)/);
+  await expect(page.getByRole("heading", { level: 1, name: "Silhouettes" })).toBeVisible();
+  await page.getByRole("navigation", { name: "More events" }).getByRole("link", { name: /^Next/ }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "We Push The Sky" })).toBeVisible();
+  await page.getByRole("link", { name: "Back to programme" }).click();
+  await expect(page.locator(".card")).toHaveCount(19);
+  expect(errors).toEqual([]);
 });

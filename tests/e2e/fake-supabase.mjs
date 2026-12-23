@@ -7,9 +7,10 @@ const { events } = JSON.parse(readFileSync(new URL("../../data/programme.json", 
 const venue = { id: "test", name: "Test Hall", address: "Test Road, Jaipur", latitude: null, longitude: null };
 const programme = events.filter((event) => event.number <= 19).map((event) => ({
   ...event,
-  performances: event.id === "knockers"
-    ? [{ event_id: event.id, label: null, day: "2026-12-24", start_time: "19:00:00", end_time: "20:30:00", venue }]
-    : [],
+  performances: {
+    knockers: [{ event_id: event.id, label: null, day: "2026-12-24", start_time: "19:00:00", end_time: "20:30:00", venue }],
+    mogra: [{ event_id: event.id, label: null, day: "2026-12-25", start_time: "12:00:00", end_time: "13:15:00", venue }],
+  }[event.id] ?? [],
 }));
 const users = new Map(); // email -> { id, password, name }
 const favourites = new Map(); // user id -> Map(event id -> row)
